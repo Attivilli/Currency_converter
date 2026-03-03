@@ -1,0 +1,106 @@
+/* For a specific website or specific webpage the default setting of margin and padding*/ 
+* 
+{
+  margin: 0;
+  padding: 0;
+}
+
+/* In order to arrage the child elements in the container we use flex */
+/* By using flex, we can set the direction of the child elements 
+   inside  the container using flex-direction */ 
+/*flex-direction: row is the default flex direction*/ 
+/*In the flex container, child elements are present are to be aligned towards
+the center along the axis : align-items */  
+/*justify-content moves towards the center of the main axis*/ 
+/*min-height: 100vh, is nothing but in order to increase the size of the text.*/
+     
+body 
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4e4ba;
+}
+
+/*Distance between content and border is called : padding*/ 
+/*In order to get round edges instead of pointed edges we use border-radius*/
+/*In order to increase the size of the text we use min-height*/
+/*width:40vh, is nothing but 40% of the height of the webpage*/
+.container {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 40vh;
+}
+
+/*Space outside the border is called margin*/
+/*Syntax is: margin-top margin-right margin-bottom margin-left*/
+/*font-size of the root: 16px*/
+/*The default sixe of the rott is 16px*/
+form 
+{
+  margin: 2rem 0 1rem 0;
+}
+
+
+form select,
+button,
+input {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.75rem;
+}
+
+/*Syntax of border: border-width border-style border-color*/
+form input {
+  border: 1px solid lightgray;
+  font-size: 1rem;
+  height: 3rem;
+  padding-left: 0.5rem;
+}
+
+/*justify-content: justify-content moves towards the center of the main axis*/ 
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.dropdown i {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+.select-container img {
+  max-width: 2rem;
+}
+
+.select-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6rem;
+  border-radius: 0.5rem;
+  border: 1px solid lightgray;
+}
+
+.select-container select {
+  font-size: 1rem;
+  width: auto;
+}
+
+.msg {
+  margin: 2rem 0 2rem 0;
+}
+
+form button {
+  height: 3rem;
+  background-color: #af4d98;
+  color: #fff;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
